@@ -79,7 +79,8 @@ The output `result.png` shows the fluoroscopy image with the markers, and an ove
 ## How to reproduce
 
 ```bash
-cd /data/ecervera/OSRR/RAL/2018/repos/SuzyZhou27__Stent-Graft-3D-Instantiation
+git clone -b osrr-replication https://github.com/OpenSourceRoboticsRepos/SuzyZhou27__Stent-Graft-3D-Instantiation.git
+cd SuzyZhou27__Stent-Graft-3D-Instantiation
 docker build --progress=plain -t osrr/suzyzhou27__stent-graft-3d-instantiation:demo .
 docker run --rm --name osrr_stentgraft -v $PWD/out:/out osrr/suzyzhou27__stent-graft-3d-instantiation:demo
 # interactive: docker run --rm -it --name osrr_stentgraft osrr/suzyzhou27__stent-graft-3d-instantiation:demo octave-cli
