@@ -10,8 +10,8 @@ ros: none
 upstream_docker: none
 replication_files: CLAUDE.md, Dockerfile, docker/run_demo.sh, docker/demo_eval.m, docker/read_ply_bin.m
 base_image: ubuntu:24.04
-gpu_required: no
-data: bundled (Data/: 25 2D/3D markers, segment models, fluoroscopy image, ground-truth mesh Stent Graft.ply)
+gpu_required: "no"
+data: "bundled (Data/: 25 2D/3D markers, segment models, fluoroscopy image, ground-truth mesh Stent Graft.ply)"
 demo: Runs upstream Demo.m pipeline (per-loop RPnP + segment alignment + shape interpolation) in Octave, evaluates the instantiated mesh against the bundled ground truth, writes PLY + PNG
 run_command: docker build --progress=plain -t osrr/suzyzhou27__stent-graft-3d-instantiation:demo . && docker run --rm --name osrr_stentgraft -v $PWD/out:/out osrr/suzyzhou27__stent-graft-3d-instantiation:demo
 result: partial
@@ -20,7 +20,7 @@ fixes: MATLAB->Octave with octave-statistics (knnsearch) and octave-image (imsho
 image_size: 1.01 GB
 build_minutes: 1
 work_minutes: 25
-date: 2026-12-06
+date: "2026-12-06"
 ---
 
 ## Summary
